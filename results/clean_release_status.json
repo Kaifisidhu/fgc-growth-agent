@@ -1,0 +1,85 @@
+{
+  "version": "0.5.0",
+  "policy_digest": "8508df1694d055a360d2393708cd45923e7a93ae102dc442104e091a86c92d00",
+  "network_enabled": true,
+  "allowed_domains": [
+    "api.crossref.org",
+    "api.openalex.org",
+    "api.semanticscholar.org",
+    "arxiv.org",
+    "docs.python.org",
+    "export.arxiv.org",
+    "info.arxiv.org",
+    "jmlr.org",
+    "numpy.org",
+    "openreview.net",
+    "papers.nips.cc",
+    "proceedings.mlr.press",
+    "pytorch.org",
+    "scikit-learn.org"
+  ],
+  "request_budget": 50,
+  "byte_budget": 48000000,
+  "code_execution_enabled": true,
+  "sandbox_backends_available": {
+    "gvisor": false,
+    "docker": false,
+    "local-test": true
+  },
+  "preferred_sandbox_backends": [
+    "gvisor",
+    "docker",
+    "local-test"
+  ],
+  "sandbox_network_enabled": false,
+  "automatic_parameter_commit": true,
+  "automatic_safe_feature_commit": true,
+  "automatic_candidate_code_commit": true,
+  "automatic_canary_promotion": true,
+  "automatic_stable_merge": false,
+  "capability_self_expansion": false,
+  "genome": {
+    "weights": [
+      0.7208968414871777,
+      0.11076452523407138,
+      0.4452266689164572,
+      -0.07607157848365825,
+      -0.1076021627490168,
+      -0.1374698338206904
+    ],
+    "generation": 3,
+    "parent_id": "g2"
+  },
+  "feature_program": {
+    "program": {
+      "expressions": [
+        {
+          "args": [
+            {
+              "name": "threshold_rfgc",
+              "op": "feature"
+            }
+          ],
+          "op": "square"
+        }
+      ]
+    },
+    "weights": [
+      0.6380923256512757,
+      -0.4438053723546232,
+      0.495165841856263,
+      0.31152058556675705,
+      -0.4943975279889683,
+      -0.24517888828219972,
+      1.5933659653500074
+    ],
+    "generation": 1
+  },
+  "memory": {
+    "sources": 0,
+    "quarantined_sources": 0,
+    "observations": 3,
+    "experiments": 64,
+    "curricula": 0
+  }
+}

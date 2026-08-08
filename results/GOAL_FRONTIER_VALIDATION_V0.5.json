@@ -1,0 +1,87 @@
+{
+  "adaptive_gain_bootstrap_95ci": [
+    0.0012157175357098626,
+    0.012208153672700029
+  ],
+  "adaptive_vs_best_fixed_best_gain": 0.020526681036310834,
+  "adaptive_vs_best_fixed_mean_gain": 0.00682561312727567,
+  "adaptive_vs_best_fixed_median_gain": 0.004554310386252647,
+  "adaptive_vs_best_fixed_positive_seeds": 11,
+  "adaptive_vs_best_fixed_total_seeds": 12,
+  "adaptive_vs_best_fixed_worst_gain": -0.014581556024445441,
+  "aggregate": [
+    {
+      "net_utility": 0.4915394299219425,
+      "nuisance_rate": 0.0,
+      "policy": "cgf_adaptive",
+      "regret": 0.10812833402528461,
+      "success_rate": 0.5099074074074074,
+      "success_std": 0.029456194847427866,
+      "utility_std": 0.02857371457845153,
+      "worst_phase_success": 0.40194444444444444
+    },
+    {
+      "net_utility": 0.4830799537414361,
+      "nuisance_rate": 0.0,
+      "policy": "expected_fgc",
+      "regret": 0.11658781020579102,
+      "success_rate": 0.49277777777777776,
+      "success_std": 0.03303400961502846,
+      "utility_std": 0.0330777327308824,
+      "worst_phase_success": 0.36000000000000004
+    },
+    {
+      "net_utility": 0.4666068913697632,
+      "nuisance_rate": 0.0,
+      "policy": "tail_frontier",
+      "regret": 0.1330608725774639,
+      "success_rate": 0.46925925925925926,
+      "success_std": 0.02929525127218804,
+      "utility_std": 0.029262036133199602,
+      "worst_phase_success": 0.3086111111111111
+    },
+    {
+      "net_utility": 0.4654478219314829,
+      "nuisance_rate": 0.0,
+      "policy": "robust_fgc",
+      "regret": 0.13421994201574425,
+      "success_rate": 0.48435185185185187,
+      "success_std": 0.02916903148982875,
+      "utility_std": 0.03177658310634737,
+      "worst_phase_success": 0.33749999999999997
+    },
+    {
+      "net_utility": 0.3146296296296296,
+      "nuisance_rate": 0.0,
+      "policy": "immediate",
+      "regret": 0.28503813431759756,
+      "success_rate": 0.3146296296296296,
+      "success_std": 0.024296306561548284,
+      "utility_std": 0.024296306561548284,
+      "worst_phase_success": 0.21999999999999997
+    },
+    {
+      "net_utility": 0.16888513919613726,
+      "nuisance_rate": 0.30351851851851847,
+      "policy": "random",
+      "regret": 0.4307826247510898,
+      "success_rate": 0.22527777777777772,
+      "success_std": 0.02024610089798201,
+      "utility_std": 0.019373183103071404,
+      "worst_phase_success": 0.1497222222222222
+    },
+    {
+      "net_utility": -0.014167998882112608,
+      "nuisance_rate": 1.0,
+      "policy": "empowerment",
+      "regret": 0.6138357628293398,
+      "success_rate": 0.04379629629629626,
+      "success_std": 0.0068568550302124396,
+      "utility_std": 0.007152181545041929,
+      "worst_phase_success": 0.02277777777777773
+    }
+  ],
+  "episodes_per_seed": 900,
+  "seeds": 12,
+  "total_episodes_per_policy": 10800
+}

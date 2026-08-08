@@ -1,0 +1,11 @@
+[Unit]
+Description=Run FGC bounded growth cycle daily
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+RandomizedDelaySec=30m
+Unit=fgc-growth.service
+
+[Install]
+WantedBy=timers.target

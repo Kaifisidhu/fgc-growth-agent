@@ -1,0 +1,20 @@
+{
+  "balanced": {
+    "description": "One CPU, 1 GB RAM, 4 code experiments, no runtime network.",
+    "wall_seconds": 120,
+    "memory_mb": 1024,
+    "experiment_budget": 4,
+    "runtime_network": false,
+    "automatic_candidate_commit": true,
+    "automatic_stable_merge": false
+  },
+  "research_aggressive": {
+    "description": "More compute and experiments, while preserving the same isolation and authority boundary.",
+    "wall_seconds": 300,
+    "memory_mb": 4096,
+    "experiment_budget": 12,
+    "runtime_network": false,
+    "automatic_candidate_commit": true,
+    "automatic_stable_merge": false
+  }
+}

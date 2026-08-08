@@ -1,0 +1,3764 @@
+[
+  {
+    "generation": 0,
+    "candidate": {
+      "weights": [
+        0.17001666971982243,
+        0.3952093785052774,
+        0.38531628625543635,
+        0.40054393701241936,
+        0.20577514321960266,
+        0.3996349734371494
+      ],
+      "generation": 1,
+      "parent_id": "g0"
+    },
+    "accepted": false,
+    "reason": "worst-decile utility regressed; holdout regret increased",
+    "incumbent_score": 0.44001547122852597,
+    "candidate_score": 0.596703464339223,
+    "incumbent_metrics": {
+      "utility_mean": 0.45195609037053713,
+      "utility_worst_decile": 0.18809211624339198,
+      "robust_capacity_mean": 0.4124819113575085,
+      "regret_mean": 0.29404925471472115,
+      "raw_support_mean": 4.252595715944489
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.44580746476182065,
+      "utility_worst_decile": 0.1674609768079989,
+      "robust_capacity_mean": 0.4174920318087175,
+      "regret_mean": 0.30019788032343775,
+      "raw_support_mean": 4.219993228862576
+    }
+  },
+  {
+    "generation": 0,
+    "candidate": {
+      "weights": [
+        0.8038752864577887,
+        -0.22859609704077874,
+        0.3095555554764719,
+        -0.30122221149985257,
+        0.16177887433832772,
+        -0.12894752222354422
+      ],
+      "generation": 1,
+      "parent_id": "g0"
+    },
+    "accepted": true,
+    "reason": "accepted by FGC commit gate",
+    "incumbent_score": 0.44001547122852597,
+    "candidate_score": 0.5861648369228809,
+    "incumbent_metrics": {
+      "utility_mean": 0.45195609037053713,
+      "utility_worst_decile": 0.18809211624339198,
+      "robust_capacity_mean": 0.4124819113575085,
+      "regret_mean": 0.29404925471472115,
+      "raw_support_mean": 4.252595715944489
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.45185921493647424,
+      "utility_worst_decile": 0.18809211624339198,
+      "robust_capacity_mean": 0.4124819113575085,
+      "regret_mean": 0.2941461301487841,
+      "raw_support_mean": 4.252595715944489
+    }
+  },
+  {
+    "generation": 1,
+    "candidate": {
+      "weights": [
+        1.1365795297312415,
+        0.13509414562836478,
+        0.46104770053489164,
+        -0.029436967494899602,
+        -0.119286753235325,
+        -0.2351805816492635
+      ],
+      "generation": 2,
+      "parent_id": "g1"
+    },
+    "accepted": true,
+    "reason": "accepted by FGC commit gate",
+    "incumbent_score": 0.5861648369228809,
+    "candidate_score": 1.2309694871202215,
+    "incumbent_metrics": {
+      "utility_mean": 0.45185921493647424,
+      "utility_worst_decile": 0.18809211624339198,
+      "robust_capacity_mean": 0.4124819113575085,
+      "regret_mean": 0.2941461301487841,
+      "raw_support_mean": 4.252595715944489
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7450509363073418,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0009544087779166638,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 2,
+    "candidate": {
+      "weights": [
+        1.312822550718192,
+        0.36451826341694105,
+        0.030668928560149356,
+        0.044496969586144866,
+        -0.0013578240084873155,
+        -0.28420370814775076
+      ],
+      "generation": 3,
+      "parent_id": "g2"
+    },
+    "accepted": true,
+    "reason": "accepted by FGC commit gate",
+    "incumbent_score": 1.2309694871202215,
+    "candidate_score": 1.2312410339538122,
+    "incumbent_metrics": {
+      "utility_mean": 0.7450509363073418,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0009544087779166638,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 3,
+    "candidate": {
+      "weights": [
+        1.5771055443970285,
+        0.1098703604970766,
+        -0.11364248992140283,
+        0.20930435000976366,
+        -0.013718675081517487,
+        -0.2540735488374008
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.231122271505436,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.744949668898836,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0010556761864224217,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 3,
+    "candidate": {
+      "weights": [
+        1.1413304561606545,
+        0.8066416547851791,
+        -0.11806835584371825,
+        0.17475862905874606,
+        -0.016644306746991508,
+        -0.12420545268591524
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.2308271536390154,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7448343555985464,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0011709894867119352,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 3,
+    "candidate": {
+      "weights": [
+        1.6269051199652114,
+        0.21726306198748402,
+        0.029133194983905975,
+        0.566392556177384,
+        -0.05063147395772325,
+        -0.32258456071257624
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.231055767659968,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 3,
+    "candidate": {
+      "weights": [
+        1.293365788695657,
+        0.505313855952487,
+        0.036630001617921334,
+        0.2387485688793915,
+        -0.4426100573639347,
+        -0.31540622102320076
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.2308390953949777,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451046314063593,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0009007136788989766,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 4,
+    "candidate": {
+      "weights": [
+        1.1122884498731054,
+        0.5745788065034756,
+        -0.10710932802121395,
+        0.21219202686945465,
+        0.040956632767819225,
+        -0.14111924790033617
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.2284189214048506,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7425682761565184,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5955667552664865,
+      "regret_mean": 0.0034370689287398417,
+      "raw_support_mean": 0.12956864093010687
+    }
+  },
+  {
+    "generation": 4,
+    "candidate": {
+      "weights": [
+        1.5700548022858396,
+        0.6697519244198227,
+        0.47893678698360614,
+        0.1998978368453943,
+        -0.12658836525665834,
+        -0.24185738345822713
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.2310328950570462,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7449684499860094,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0010368950992490236,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 4,
+    "candidate": {
+      "weights": [
+        1.107603125201223,
+        0.6396477414837534,
+        0.3014252426451136,
+        -0.38157631052271557,
+        -0.23483931846484807,
+        -0.2584348834767917
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.2311034531295015,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 4,
+    "candidate": {
+      "weights": [
+        1.1977084677611485,
+        0.16952540948626071,
+        0.4537556119455114,
+        -0.04276081262037133,
+        0.0019601122853602176,
+        -0.12073876191878694
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.230596695756405,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7447684277146964,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0012369173705619621,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 5,
+    "candidate": {
+      "weights": [
+        1.404136140477638,
+        0.3393502231482062,
+        0.24239167092089753,
+        -0.03813373592203759,
+        -0.30596168790899836,
+        -0.1592599997496063
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.2307636980508099,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7447684277146964,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0012369173705619621,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 5,
+    "candidate": {
+      "weights": [
+        1.2900827820869767,
+        0.7927244465876435,
+        0.082738068355242,
+        0.5006417661500803,
+        -0.7239425911246835,
+        -0.3152807668910425
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.2310070171821428,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451046314063593,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0009007136788989766,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 5,
+    "candidate": {
+      "weights": [
+        1.5028333670683984,
+        0.6878551268886677,
+        0.5072543944641505,
+        -0.33145995829385616,
+        -0.1368656066471357,
+        -0.37941341072879564
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.2310727410313085,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.745222588780969,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007827563042893512,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 5,
+    "candidate": {
+      "weights": [
+        1.0247589537903827,
+        0.6783854772284001,
+        0.30703903192091103,
+        0.45263534870035155,
+        -0.3664848889345242,
+        -0.1028483302457204
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.230596695756405,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7447684277146964,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0012369173705619621,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 6,
+    "candidate": {
+      "weights": [
+        1.5276437844284303,
+        0.4522799333981379,
+        0.1114252519570295,
+        0.49197625472248235,
+        -0.3624015971855478,
+        -0.3312610729966225
+      ],
+      "generation": 4,
+      "parent_id": "g3"
+    },
+    "accepted": true,
+    "reason": "accepted by FGC commit gate",
+    "incumbent_score": 1.2312410339538122,
+    "candidate_score": 1.231408955740977,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 7,
+    "candidate": {
+      "weights": [
+        1.5499844699414003,
+        0.7209013454600832,
+        -0.08067434895915206,
+        0.5431216360620231,
+        -0.17817324934092568,
+        -0.2874343187857621
+      ],
+      "generation": 5,
+      "parent_id": "g4"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.231408955740977,
+    "candidate_score": 1.2313513321494027,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451876539834767,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008176911017815623,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 7,
+    "candidate": {
+      "weights": [
+        1.4006845515913793,
+        0.34888714086258477,
+        0.18889314848601851,
+        0.6709557275397545,
+        -0.5997543586331782,
+        -0.25803687488834315
+      ],
+      "generation": 5,
+      "parent_id": "g4"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.231408955740977,
+    "candidate_score": 1.2311318931836,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7449596654475773,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0010456796376810144,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 7,
+    "candidate": {
+      "weights": [
+        1.4645708136499602,
+        0.2752171089783434,
+        0.2709820404911475,
+        0.5578242985743797,
+        -0.43918793978924314,
+        -0.27810381249956156
+      ],
+      "generation": 5,
+      "parent_id": "g4"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.231408955740977,
+    "candidate_score": 1.231219741386123,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7450509363073418,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0009544087779166638,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 7,
+    "candidate": {
+      "weights": [
+        1.384502139263526,
+        0.504161691665374,
+        -0.05639009539949634,
+        0.1754553999421633,
+        -0.5784336523412692,
+        -0.24502371205392004
+      ],
+      "generation": 5,
+      "parent_id": "g4"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.231408955740977,
+    "candidate_score": 1.2311318931836,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7449596654475773,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0010456796376810144,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 8,
+    "candidate": {
+      "weights": [
+        1.4528647782599122,
+        0.6391631853623078,
+        0.06778621289221169,
+        0.5614174788553832,
+        -0.28037736561627424,
+        -0.32566380751651386
+      ],
+      "generation": 5,
+      "parent_id": "g4"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.231408955740977,
+    "candidate_score": 1.2314173246293865,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.745222588780969,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007827563042893512,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 8,
+    "candidate": {
+      "weights": [
+        1.890936371104498,
+        0.6158512905728342,
+        -0.0770497664619015,
+        0.9011405581745828,
+        -0.48831865218475223,
+        -0.37044137826065365
+      ],
+      "generation": 5,
+      "parent_id": "g4"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.231408955740977,
+    "candidate_score": 1.2313097618525382,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 8,
+    "candidate": {
+      "weights": [
+        1.4373776123635658,
+        0.3411898546135685,
+        -0.11828214469437758,
+        0.3287371538390087,
+        -0.508941436833437,
+        -0.2544855569065329
+      ],
+      "generation": 5,
+      "parent_id": "g4"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.231408955740977,
+    "candidate_score": 1.2311318931836,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7449596654475773,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0010456796376810144,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 8,
+    "candidate": {
+      "weights": [
+        1.6001178051315328,
+        0.4984027372810731,
+        -0.039108854236353977,
+        0.34569330913701823,
+        -0.4827986910460794,
+        -0.35298893552874444
+      ],
+      "generation": 5,
+      "parent_id": "g4"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.231408955740977,
+    "candidate_score": 1.2313488169150846,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 9,
+    "candidate": {
+      "weights": [
+        1.1695570241875484,
+        1.1244127996365672,
+        -0.0724764991307094,
+        0.5491084363417825,
+        -0.7880537663356102,
+        -0.25489020102908105
+      ],
+      "generation": 5,
+      "parent_id": "g4"
+    },
+    "accepted": true,
+    "reason": "accepted by FGC commit gate",
+    "incumbent_score": 1.231408955740977,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 10,
+    "candidate": {
+      "weights": [
+        1.1839384701156932,
+        1.2271608449724434,
+        -0.18404167343757188,
+        0.5919259347248365,
+        -1.1625080929801777,
+        -0.22537061904733194
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 10,
+    "candidate": {
+      "weights": [
+        1.2564127207859883,
+        1.1937765484276452,
+        -0.3319524982789259,
+        0.7792364079897814,
+        -1.0062413072141652,
+        -0.23141085990651905
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 10,
+    "candidate": {
+      "weights": [
+        1.0365160167496699,
+        1.3385657759959162,
+        0.10456276285088172,
+        0.9849946915095613,
+        -0.7631850508150524,
+        -0.22467261831144036
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313383896632668,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 10,
+    "candidate": {
+      "weights": [
+        1.1258413944313568,
+        1.2753383445333697,
+        -0.16378194073297245,
+        0.6735608910669317,
+        -1.2212969604058541,
+        -0.23479469887927668
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315359091812086,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7453457935101351,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0006595515751232446,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 11,
+    "candidate": {
+      "weights": [
+        1.3423951839310442,
+        1.0850948814301913,
+        0.0453362931296213,
+        0.7380658307321445,
+        -0.9200379518918759,
+        -0.2839517796632523
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 11,
+    "candidate": {
+      "weights": [
+        1.4597003272591227,
+        0.9984800980966129,
+        -0.14639020252254958,
+        0.7827705709053274,
+        -0.7506581185310606,
+        -0.29843282000774074
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2314473426768484,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 11,
+    "candidate": {
+      "weights": [
+        1.2105627489180066,
+        1.3518542448054693,
+        -0.3831377165281581,
+        0.6962974979252007,
+        -0.8216345396896091,
+        -0.19516190364779318
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2311318931836,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7449596654475773,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0010456796376810144,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 11,
+    "candidate": {
+      "weights": [
+        1.4028318054422741,
+        1.0726827500601226,
+        -0.1065924177055806,
+        0.617303247833387,
+        -0.6589813841188297,
+        -0.1696108087382562
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2310001986503971,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.744918309089505,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0010870359957534056,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 12,
+    "candidate": {
+      "weights": [
+        1.101304144291397,
+        1.1522501308874291,
+        -0.3299076837888168,
+        0.5014682264964536,
+        -0.7711257406648637,
+        -0.18942733014827176
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.231471841089081,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451876539834767,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008176911017815623,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 12,
+    "candidate": {
+      "weights": [
+        1.131303498191018,
+        1.187040052119796,
+        0.06310573076029623,
+        0.41125330090875956,
+        -0.7805119302088878,
+        -0.24113037604493276
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 12,
+    "candidate": {
+      "weights": [
+        1.2972333900448016,
+        1.3738721812137795,
+        -0.18224519218879368,
+        0.44745581007338264,
+        -0.6714567965637395,
+        -0.27205862772643197
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315359091812086,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7453457935101351,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0006595515751232446,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 12,
+    "candidate": {
+      "weights": [
+        0.9061445060483967,
+        1.2708772473901255,
+        0.04891113968522967,
+        0.8308661523264308,
+        -0.9030806021077193,
+        -0.18408732495700036
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.23125626765946,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 13,
+    "candidate": {
+      "weights": [
+        1.3375902360769016,
+        1.0498224942039807,
+        -0.2297754601999068,
+        0.8301255612781986,
+        -1.0731401993307945,
+        -0.25555311960201454
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 13,
+    "candidate": {
+      "weights": [
+        1.157557686313182,
+        1.1190557291016054,
+        -0.09050729317882975,
+        0.4995970638584284,
+        -0.7638384906878695,
+        -0.2118321946724167
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313513321494027,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451876539834767,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008176911017815623,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 13,
+    "candidate": {
+      "weights": [
+        1.141630936328229,
+        1.2960492937094563,
+        -0.00933133815489734,
+        0.5600382396858329,
+        -1.1339685496413745,
+        -0.26129213926053557
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2314048390466241,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 13,
+    "candidate": {
+      "weights": [
+        1.1045880829262043,
+        1.027670900312648,
+        0.19240257417826406,
+        0.4014248309463679,
+        -0.7209949929066779,
+        -0.23644855084052127
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.23125626765946,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 14,
+    "candidate": {
+      "weights": [
+        1.2873751665560649,
+        1.2629737548869198,
+        -0.022356443008112833,
+        0.5200340994639336,
+        -1.1393409749808043,
+        -0.263094029577603
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 14,
+    "candidate": {
+      "weights": [
+        1.035059945757728,
+        1.068307493886711,
+        -0.007772106459987979,
+        0.46897809539795376,
+        -0.8413301066221672,
+        -0.2271481976695373
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315107411933477,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7453196449513185,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0006857001339398697,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 14,
+    "candidate": {
+      "weights": [
+        1.2077235294814532,
+        1.0511975860296199,
+        -0.11692562039696555,
+        0.6225478427078012,
+        -0.9273358245471253,
+        -0.2548457735973639
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315107411933477,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7453196449513185,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0006857001339398697,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 14,
+    "candidate": {
+      "weights": [
+        1.0608219268038694,
+        1.093062804168227,
+        -0.12740170500542217,
+        0.39526634827154306,
+        -0.7859488730543053,
+        -0.2173946494066688
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.231408955740977,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 15,
+    "candidate": {
+      "weights": [
+        1.1182597521088633,
+        1.159829204826249,
+        -0.03217809703759811,
+        0.5760841657330081,
+        -0.8595191432262342,
+        -0.22393848491445173
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313097618525382,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 15,
+    "candidate": {
+      "weights": [
+        1.1750196898182304,
+        1.1636842368208156,
+        -0.045439983295325455,
+        0.5722472626146367,
+        -0.79196803008008,
+        -0.21754732118264974
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313513321494027,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451876539834767,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008176911017815623,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 15,
+    "candidate": {
+      "weights": [
+        1.0169463826200498,
+        1.5529248131608568,
+        0.062045485271641235,
+        0.5760779014269327,
+        -1.167300849961606,
+        -0.2374795926650578
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2314048390466241,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 15,
+    "candidate": {
+      "weights": [
+        1.3210202747663489,
+        1.2323606145939245,
+        0.04666094669987553,
+        0.5282483196915516,
+        -0.8176554647625249,
+        -0.259063837937497
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2312689996706663,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451876539834767,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008176911017815623,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 16,
+    "candidate": {
+      "weights": [
+        1.024470707431899,
+        1.1234197342371837,
+        -0.041541404758529285,
+        0.671141161364271,
+        -0.6997244890662572,
+        -0.23094659524268232
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315339631551956,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 16,
+    "candidate": {
+      "weights": [
+        1.154902996960575,
+        1.152483302571239,
+        -0.08890129009590368,
+        0.3615423889164141,
+        -1.056349553988044,
+        -0.2520928638828917
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 16,
+    "candidate": {
+      "weights": [
+        1.1118881619830128,
+        1.0755415258470944,
+        -0.11219908397907521,
+        0.5321923055812336,
+        -0.921203354032361,
+        -0.18339436528691155
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2311318931836,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7449596654475773,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0010456796376810144,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 16,
+    "candidate": {
+      "weights": [
+        1.1494581962305186,
+        1.2687378784171417,
+        -0.16075057754420383,
+        0.5751159448507285,
+        -0.744880163849638,
+        -0.18333113665900028
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.231122271505436,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.744949668898836,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0010556761864224217,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 17,
+    "candidate": {
+      "weights": [
+        1.071700453303416,
+        1.378797244744721,
+        -0.08349930080536912,
+        0.6186602501323755,
+        -0.9587618635785882,
+        -0.21952736533893638
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2314473426768484,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 17,
+    "candidate": {
+      "weights": [
+        1.0299023175063184,
+        1.2847027776321696,
+        -0.12332087899492142,
+        0.6596604418070251,
+        -0.9306805155957963,
+        -0.20745870548838585
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2314473426768484,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 17,
+    "candidate": {
+      "weights": [
+        1.2705394140618382,
+        1.2196602443203037,
+        -0.13641088374685784,
+        0.5705706775846543,
+        -1.079683164887389,
+        -0.25710404958153293
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2314473426768484,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 17,
+    "candidate": {
+      "weights": [
+        1.1542507599285372,
+        1.124910872393232,
+        -0.22559120260096616,
+        0.5299134570014691,
+        -0.8335361682109239,
+        -0.23626448662177252
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315359091812086,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7453457935101351,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0006595515751232446,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 18,
+    "candidate": {
+      "weights": [
+        1.2499253810656177,
+        1.262678621127761,
+        -0.147537206812412,
+        0.597781421988248,
+        -0.9497003200681693,
+        -0.2680632377987298
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.231610155266211,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7453457935101351,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0006595515751232446,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 18,
+    "candidate": {
+      "weights": [
+        1.0590884768232847,
+        1.3576217550327114,
+        -0.10757225064675799,
+        0.6276751462075187,
+        -0.7514025201427986,
+        -0.22974678208739419
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 18,
+    "candidate": {
+      "weights": [
+        1.1555229845369777,
+        1.185889656515499,
+        -0.04245645857581154,
+        0.4099076489266814,
+        -0.8339672014689288,
+        -0.2304151798728014
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 18,
+    "candidate": {
+      "weights": [
+        1.127246282292377,
+        1.4173620372282174,
+        -0.19929361907351234,
+        0.49864181854101086,
+        -1.0558574252641966,
+        -0.23507828272587258
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315359091812086,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7453457935101351,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0006595515751232446,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 19,
+    "candidate": {
+      "weights": [
+        1.0128173593926597,
+        1.35335238882399,
+        0.06976016972810965,
+        0.6665384083097197,
+        -0.9731915930481575,
+        -0.23324560037996162
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315339631551956,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 19,
+    "candidate": {
+      "weights": [
+        1.1041710217446996,
+        1.0996818565703967,
+        -0.13810762535411167,
+        0.5549016229439189,
+        -1.1314172466176124,
+        -0.21056351774056858
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 19,
+    "candidate": {
+      "weights": [
+        1.1819970279635155,
+        1.2047301718915309,
+        -0.28101680616594976,
+        0.6010021353104098,
+        -0.8832100407115,
+        -0.22019749795763727
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 19,
+    "candidate": {
+      "weights": [
+        1.2458127479636856,
+        1.2380358419401392,
+        -0.09718484780421398,
+        0.46180968708413606,
+        -0.7769772769345766,
+        -0.24637904032988112
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 20,
+    "candidate": {
+      "weights": [
+        1.1898136937100903,
+        1.162889352151651,
+        -0.1380491903304789,
+        0.5084735292039797,
+        -0.7985981831893583,
+        -0.2626873623130935
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315339631551956,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 20,
+    "candidate": {
+      "weights": [
+        1.3027386110330192,
+        1.1316021854135834,
+        -0.07483977382853768,
+        0.5748879987638303,
+        -0.6214451117503286,
+        -0.25841315437254486
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 20,
+    "candidate": {
+      "weights": [
+        1.2906224452355535,
+        1.341163551670057,
+        -0.050972626969131477,
+        0.5642313660231654,
+        -0.7265659684730977,
+        -0.2669965498549645
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 20,
+    "candidate": {
+      "weights": [
+        1.0778183342704046,
+        1.2473440533653763,
+        -0.14608562116570945,
+        0.5703311122587926,
+        -0.749670004703092,
+        -0.18774460990066447
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2311318931836,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7449596654475773,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0010456796376810144,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 21,
+    "candidate": {
+      "weights": [
+        1.078253523214051,
+        1.209757601315545,
+        0.017202335241135736,
+        0.7806591591870127,
+        -0.9912346455401175,
+        -0.24566714136618592
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315339631551956,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 21,
+    "candidate": {
+      "weights": [
+        1.1895460453675053,
+        1.2011336525596987,
+        -0.13848242483101791,
+        0.6509916252397907,
+        -0.7873169233871907,
+        -0.2368763525885096
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 21,
+    "candidate": {
+      "weights": [
+        1.1752942239549158,
+        1.3093743638839,
+        -0.02354766460546112,
+        0.6504662157125569,
+        -0.9000637994856455,
+        -0.24739522261357186
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.231408955740977,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 21,
+    "candidate": {
+      "weights": [
+        1.0783434398325575,
+        1.098957670118786,
+        -0.05231490991564566,
+        0.6498250543677853,
+        -0.848509800707013,
+        -0.19327816554719757
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.231219741386123,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7450509363073418,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0009544087779166638,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 22,
+    "candidate": {
+      "weights": [
+        1.2077738066078882,
+        1.2322671169645292,
+        -0.050782599082480506,
+        0.6073571216959459,
+        -0.9340199624087591,
+        -0.26605485499915954
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 22,
+    "candidate": {
+      "weights": [
+        1.2267996026536234,
+        1.1118341591311067,
+        -0.11183954430988144,
+        0.47313610269743744,
+        -0.9015761538331166,
+        -0.2421498764886092
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 22,
+    "candidate": {
+      "weights": [
+        1.1992835445348808,
+        1.3812381162152647,
+        -0.07300336957181752,
+        0.7167453885214154,
+        -0.9266492054985198,
+        -0.2381529770533127
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 22,
+    "candidate": {
+      "weights": [
+        1.1678924305173675,
+        1.1602046513399422,
+        -0.07216792025768687,
+        0.5877820218936122,
+        -0.8467011364689783,
+        -0.24132626228334922
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2314473426768484,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 23,
+    "candidate": {
+      "weights": [
+        1.2283083091030067,
+        1.3173049622964894,
+        -0.054768178144164695,
+        0.6451820678995929,
+        -0.8956481268915601,
+        -0.27435232258912684
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 23,
+    "candidate": {
+      "weights": [
+        1.169330538857023,
+        1.0926815384801551,
+        -0.1785117155947835,
+        0.5688646144147979,
+        -0.779054877450537,
+        -0.2502311335350583
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 23,
+    "candidate": {
+      "weights": [
+        1.1516960241322474,
+        1.3132260289401092,
+        -0.10853754063066284,
+        0.6513915643658392,
+        -0.8491600679196626,
+        -0.22781192132214886
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 23,
+    "candidate": {
+      "weights": [
+        1.1023987326332128,
+        1.0936095815107785,
+        -0.08385015329443461,
+        0.5729684719819454,
+        -0.8295911154836619,
+        -0.21934065644970524
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 24,
+    "candidate": {
+      "weights": [
+        1.200258948883801,
+        1.1447766366067016,
+        0.04129837272907072,
+        0.490268820646204,
+        -0.8526841741321325,
+        -0.250967727093899
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 24,
+    "candidate": {
+      "weights": [
+        1.1514119129951923,
+        1.1913353556425887,
+        -0.1125301581337347,
+        0.5150498517664193,
+        -0.7788478418354714,
+        -0.23100181304258588
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 24,
+    "candidate": {
+      "weights": [
+        1.105305063339466,
+        1.093492031346287,
+        -0.02245479387026341,
+        0.6133139609868017,
+        -0.8255874717067972,
+        -0.22996487156308046
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 24,
+    "candidate": {
+      "weights": [
+        1.2100996122783534,
+        1.3363602321632864,
+        -0.05246492307028991,
+        0.6228569133862807,
+        -0.9397839816337915,
+        -0.26181722592594725
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315107411933477,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7453196449513185,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0006857001339398697,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 25,
+    "candidate": {
+      "weights": [
+        1.170703363710628,
+        1.3007982050705413,
+        -0.022948164336650853,
+        0.5966667406733075,
+        -0.8661902054608379,
+        -0.25925923126702793
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 25,
+    "candidate": {
+      "weights": [
+        1.1497646783099698,
+        1.191581555519714,
+        -0.1072802421937266,
+        0.6048326423374047,
+        -0.8044076057744888,
+        -0.24966202663323647
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 25,
+    "candidate": {
+      "weights": [
+        1.0989860499361948,
+        1.2543548487152263,
+        -0.06354874585863489,
+        0.58096574416514,
+        -0.9378958805350393,
+        -0.22639468628579032
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2314473426768484,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 25,
+    "candidate": {
+      "weights": [
+        1.1555506886101494,
+        1.301296091008255,
+        -0.017102048230725586,
+        0.5897063853915264,
+        -1.009456207078899,
+        -0.23822255335381576
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 26,
+    "candidate": {
+      "weights": [
+        1.1497983698166523,
+        1.3381396952181766,
+        -0.08643799966488896,
+        0.5753475383958144,
+        -0.991067895205563,
+        -0.2530343796183441
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 26,
+    "candidate": {
+      "weights": [
+        1.2162533450316644,
+        1.106228224415504,
+        -0.19358023423557782,
+        0.5790502199290575,
+        -0.8071473097735938,
+        -0.2592475281586457
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 26,
+    "candidate": {
+      "weights": [
+        1.1536596094216678,
+        1.2424723414060788,
+        -0.07450664803619282,
+        0.7141183545675478,
+        -1.122628155030054,
+        -0.24761895067635753
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315107411933477,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7453196449513185,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0006857001339398697,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 26,
+    "candidate": {
+      "weights": [
+        1.1883112538041432,
+        1.105319671799552,
+        -0.11218304763452766,
+        0.601756686642754,
+        -1.0433403085884358,
+        -0.2443197618773833
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.231408955740977,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 27,
+    "candidate": {
+      "weights": [
+        1.1866693631654017,
+        1.0696324957339334,
+        -0.13761755763845063,
+        0.565511563494118,
+        -0.8312398565874091,
+        -0.2369998328579053
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 27,
+    "candidate": {
+      "weights": [
+        1.1685213223133355,
+        1.2899948423818293,
+        -0.058257071304749226,
+        0.5895549180044005,
+        -1.1822486031148025,
+        -0.24090358082268926
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 27,
+    "candidate": {
+      "weights": [
+        1.15800853158558,
+        1.1442426475432284,
+        -0.029937884610989035,
+        0.583351419598803,
+        -0.8025855069585169,
+        -0.23610235259151208
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 27,
+    "candidate": {
+      "weights": [
+        1.2048633803020181,
+        1.2900480364336164,
+        -0.1046649577074012,
+        0.6315417770214721,
+        -0.9880988385940535,
+        -0.24617579313006255
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2314473426768484,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 28,
+    "candidate": {
+      "weights": [
+        1.1529202635303686,
+        1.1112667415227606,
+        -0.10562442521324497,
+        0.5980182403213544,
+        -0.7626057078542676,
+        -0.2514973501538705
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 28,
+    "candidate": {
+      "weights": [
+        1.1355527479795737,
+        1.1540462279798445,
+        -0.07614100367063457,
+        0.513098504525797,
+        -0.8175697460733803,
+        -0.23207828380900908
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 28,
+    "candidate": {
+      "weights": [
+        1.1597997885039764,
+        1.0838282092410305,
+        -0.08966492845738622,
+        0.5233829941502476,
+        -0.7939594015903121,
+        -0.239391377198685
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2314473426768484,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452138938319725,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0007914512532859765,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 28,
+    "candidate": {
+      "weights": [
+        1.1645732890830296,
+        1.1255838530532207,
+        -0.07965113407359849,
+        0.49130652201951,
+        -0.7687532871769416,
+        -0.2376008741998264
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 29,
+    "candidate": {
+      "weights": [
+        1.1788121783853807,
+        1.125899127928827,
+        -0.07422518174731518,
+        0.6126812974657508,
+        -0.7470879161864339,
+        -0.25906389680895064
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 29,
+    "candidate": {
+      "weights": [
+        1.216705043772034,
+        1.134444233674627,
+        -0.04775848452302027,
+        0.5178770659389019,
+        -0.7666554656313314,
+        -0.2700535546659523
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 29,
+    "candidate": {
+      "weights": [
+        1.186921887032123,
+        1.1475966004717382,
+        -0.013578734233878412,
+        0.484563688183949,
+        -0.8136953825603898,
+        -0.24204625905210905
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 29,
+    "candidate": {
+      "weights": [
+        1.17054938060481,
+        1.095010991297121,
+        -0.07271577280841664,
+        0.5525288766299219,
+        -0.7761401004631487,
+        -0.23040744173130803
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 30,
+    "candidate": {
+      "weights": [
+        1.1801479112560591,
+        1.0881038732545736,
+        -0.15915056050297918,
+        0.5419888295811671,
+        -0.7947211965003435,
+        -0.260097364421324
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315339631551956,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 30,
+    "candidate": {
+      "weights": [
+        1.2186043790842722,
+        1.1096740818086084,
+        -0.06866390914628724,
+        0.5791527566688136,
+        -0.7657207907831561,
+        -0.24096599653871748
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 30,
+    "candidate": {
+      "weights": [
+        1.2353864686287208,
+        1.1969984018743385,
+        -0.10072960976764822,
+        0.6759996086820332,
+        -1.0039122181306221,
+        -0.2407832111038352
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 30,
+    "candidate": {
+      "weights": [
+        1.0939413669838391,
+        1.113623958943214,
+        -0.04485339424172499,
+        0.6233104957309608,
+        -0.7827432243625145,
+        -0.22340969423670085
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2313767765991381,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7451405784265591,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0008647666586992794,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 31,
+    "candidate": {
+      "weights": [
+        1.2103772846221343,
+        1.1469454020044956,
+        -0.03321917660289088,
+        0.5401219234410852,
+        -0.7145487904781902,
+        -0.2711977435920731
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 31,
+    "candidate": {
+      "weights": [
+        1.1645727471100482,
+        1.1894829191212855,
+        0.0015048983744506833,
+        0.7151337253647594,
+        -1.1081765467507676,
+        -0.2608537701164528
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315167387022496,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 31,
+    "candidate": {
+      "weights": [
+        1.1837673906579669,
+        1.1561056114409405,
+        -0.1231821340206313,
+        0.5132204727101276,
+        -0.7134338813589479,
+        -0.25206010677656
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315359091812086,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7453457935101351,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0006595515751232446,
+      "raw_support_mean": 0.0
+    }
+  },
+  {
+    "generation": 31,
+    "candidate": {
+      "weights": [
+        1.2051799138360446,
+        1.124507357418205,
+        -0.0813596110889239,
+        0.5327572965649978,
+        -0.6945895765544391,
+        -0.2571639071475527
+      ],
+      "generation": 6,
+      "parent_id": "g5"
+    },
+    "accepted": false,
+    "reason": "insufficient total improvement",
+    "incumbent_score": 1.2315167387022496,
+    "candidate_score": 1.2315107411933477,
+    "incumbent_metrics": {
+      "utility_mean": 0.7452487373397856,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.000756607745472726,
+      "raw_support_mean": 0.0
+    },
+    "candidate_metrics": {
+      "utility_mean": 0.7453196449513185,
+      "utility_worst_decile": 0.5271425583943397,
+      "robust_capacity_mean": 0.5971449700265397,
+      "regret_mean": 0.0006857001339398697,
+      "raw_support_mean": 0.0
+    }
+  }
+]

@@ -1,0 +1,15 @@
+FROM python:3.13-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1
+
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends bash git ripgrep jq ca-certificates \
+ && rm -rf /var/lib/apt/lists/* \
+ && python -m pip install --no-cache-dir \
+      numpy==2.3.5 pandas==2.3.3 pytest==9.0.2 \
+      ruff==0.14.10 mypy==1.19.0 coverage==7.13.1
+
+RUN mkdir -p /workspace /tmp/home && chmod 0777 /workspace /tmp/home
+WORKDIR /workspace

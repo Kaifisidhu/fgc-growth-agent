@@ -1,0 +1,27 @@
+{
+  "experiment_id": "1783833639-e27c8b95",
+  "branch": "experiment/unsafe-network-shell-plugin-1783833639-e27c8b95",
+  "backend": "local-test",
+  "commands": [
+    {
+      "backend": "local-test",
+      "command": "python -c \"print('candidate command passed')\"",
+      "returncode": 0,
+      "stdout": "candidate command passed\n",
+      "stderr": "",
+      "duration_seconds": 1.0143724640001892,
+      "timed_out": false
+    }
+  ],
+  "tests_passed": true,
+  "auto_promoted": false,
+  "candidate_ref": null,
+  "findings": [
+    "static guard src/fgc_growth/experimental/unsafe_plugin.py: forbidden import: subprocess"
+  ],
+  "changed_files": [
+    "src/fgc_growth/experimental/unsafe_plugin.py"
+  ],
+  "duration_seconds": 1.1941972439999518,
+  "result_path": "/mnt/data/FGC_Growth_Agent_v0.5/workspace/code_lab/records/1783833639-e27c8b95.json"
+}

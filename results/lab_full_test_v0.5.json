@@ -1,0 +1,9 @@
+{
+  "backend": "local-test",
+  "command": "python -m pytest -q",
+  "returncode": 0,
+  "stdout": "...................................                                      [100%]\n35 passed in 20.15s\n",
+  "stderr": "",
+  "duration_seconds": 22.844265034000273,
+  "timed_out": false
+}

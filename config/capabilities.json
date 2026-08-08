@@ -1,0 +1,67 @@
+{
+  "version": "0.4",
+  "network_research_plane": {
+    "enabled": true,
+    "methods": ["GET", "HEAD"],
+    "schemes": ["https"],
+    "allowed_domains": [
+      "export.arxiv.org",
+      "arxiv.org",
+      "info.arxiv.org",
+      "api.crossref.org",
+      "api.openalex.org",
+      "api.semanticscholar.org",
+      "openreview.net",
+      "proceedings.mlr.press",
+      "jmlr.org",
+      "papers.nips.cc",
+      "docs.python.org",
+      "numpy.org",
+      "scikit-learn.org",
+      "pytorch.org"
+    ],
+    "cookies": false,
+    "credentials": false,
+    "write_requests": false,
+    "max_requests_per_cycle": 50,
+    "max_response_bytes": 4000000,
+    "max_bytes_per_cycle": 48000000,
+    "capability_lease_seconds": 900,
+    "memory_admission_sentry": true,
+    "instruction_like_content_quarantined": true
+  },
+  "candidate_code_plane": {
+    "bash": true,
+    "python": true,
+    "git": true,
+    "testing_and_static_analysis": true,
+    "runtime_network": false,
+    "preferred_backends": ["gvisor", "rootless-docker"],
+    "memory_mb": 4096,
+    "cpu_seconds": 300,
+    "wall_seconds": 420,
+    "pids_limit": 256,
+    "max_experiments_per_cycle": 16,
+    "host_credentials": false,
+    "host_root": false,
+    "docker_socket_inside_candidate": false
+  },
+  "science_plane": {
+    "bayesian_experiment_scheduler": true,
+    "diversity_archive": true,
+    "world_model_ensemble": true,
+    "uncertainty_calibration": true,
+    "adversarial_distribution_shift": true,
+    "bootstrap_canary_gate": true,
+    "hash_chained_provenance": true
+  },
+  "evolution": {
+    "automatic_parameter_commit": true,
+    "automatic_safe_feature_commit": true,
+    "automatic_candidate_branch_code_commit": true,
+    "automatic_canary_promotion": true,
+    "automatic_stable_merge": false,
+    "human_review_for_core_code": true,
+    "capability_self_expansion": false
+  }
+}

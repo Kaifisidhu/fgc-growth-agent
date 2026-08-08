@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Open-Ended Evolution of Self-Improving Agents",
+    "identifier": "arXiv:2505.22954",
+    "role": "Darwin Godel Machine: code mutation plus empirical benchmark selection"
+  },
+  {
+    "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+    "identifier": "arXiv:2506.13131",
+    "role": "evolutionary program search with automatic evaluators"
+  },
+  {
+    "title": "SWE-EVO: Benchmarking Coding Agents in Long-Horizon Software Evolution Scenarios",
+    "identifier": "arXiv:2512.18470",
+    "role": "long-horizon software evolution benchmark and capability gap"
+  },
+  {
+    "title": "Safety in Self-Evolving LLM Agent Systems",
+    "identifier": "arXiv:2606.23075",
+    "role": "persistent and amplified risks created by self-evolution"
+  },
+  {
+    "title": "Zombie Agents: Persistent Control of Self-Evolving LLM Agents via Self-Reinforcing Injections",
+    "identifier": "arXiv:2602.15654",
+    "role": "untrusted web content can become persistent malicious memory"
+  },
+  {
+    "title": "AI Agent Security Cheat Sheet",
+    "identifier": "OWASP",
+    "role": "least privilege, tool restrictions, memory and execution security"
+  }
+]

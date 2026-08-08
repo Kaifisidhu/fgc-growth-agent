@@ -1,0 +1,30 @@
+# HUMAN REVIEW REQUIRED
+# allowed_by_static_guard=True
+# findings=[]
+# sha256=e3adb8448bb1bc132ea7877fc7752f53b3ac9d6ca8442504036dc8de3dfbec6d
+
+"""Candidate nonlinear feature map proposed from benchmark diagnosis.
+
+Diagnosis from the latest lineage: insufficient total improvement
+
+This proposal adds interactions between robust capacity, threshold capacity,
+and cost. It contains no I/O, network, process, or filesystem capability.
+"""
+from __future__ import annotations
+import numpy as np
+
+
+def transform_features(base: np.ndarray) -> np.ndarray:
+    """Map [fgc, rfgc, entropic, threshold, support, cost] to richer features."""
+    x = np.asarray(base, dtype=float)
+    if x.shape[-1] != 6:
+        raise ValueError("expected six base features")
+    fgc, rfgc, entropic, threshold, support, cost = np.moveaxis(x, -1, 0)
+    extra = np.stack([
+        rfgc * threshold,
+        fgc * rfgc,
+        rfgc / (1.0 + np.maximum(cost, 0.0)),
+        threshold / (1.0 + np.maximum(cost, 0.0)),
+        support * (1.0 - rfgc),
+    ], axis=-1)
+    return np.concatenate([x, extra], axis=-1)

@@ -1,0 +1,24 @@
+[Unit]
+Description=FGC v0.3 sandboxed research and candidate-code growth cycle
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/FGC_Growth_Agent_v0.3
+Environment=FGC_SANDBOX_BACKEND=gvisor
+ExecStart=%h/FGC_Growth_Agent_v0.3/scripts/run_advanced_cycle.sh
+Nice=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=%h/FGC_Growth_Agent_v0.3/workspace %h/FGC_Growth_Agent_v0.3/results
+LockPersonality=true
+MemoryDenyWriteExecute=true
+CapabilityBoundingSet=
+SystemCallArchitectures=native
+UMask=0077
+
+[Install]
+WantedBy=default.target

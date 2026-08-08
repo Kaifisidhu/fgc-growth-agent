@@ -1,0 +1,10 @@
+{
+  "proposal": "/mnt/data/FGC_Growth_Agent/workspace/proposals/nonlinear_goal_features-e3adb8448bb1.py.proposal",
+  "automatic_code_commit": false,
+  "human_review_required": true,
+  "memory": {
+    "sources": 0,
+    "observations": 1,
+    "experiments": 151
+  }
+}

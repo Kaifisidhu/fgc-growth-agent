@@ -1,0 +1,811 @@
+{
+  "version": "0.5.0",
+  "file_count": 161,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size_bytes": 672,
+      "sha256": "7a46942550c65d3ef070e47d38b301253c46f94397db9810262e5c4fcaabd459"
+    },
+    {
+      "path": "MODEL_CARD.md",
+      "size_bytes": 1688,
+      "sha256": "9f1812c455af54a92717e127845854ef70b58e5abfd20a8295ec01e5fd66b2d0"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4601,
+      "sha256": "2da0d55b24e5c6b921a08b99a67a547f877bca00bb42a17fde9722e24dc58725"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "size_bytes": 1130,
+      "sha256": "2c0549aefcbaabfaf544a79af305f88a2029c0cd9eb107ffd58ca73c61bd2316"
+    },
+    {
+      "path": "REQUIREMENTS_LOCK.txt",
+      "size_bytes": 110,
+      "sha256": "76945c8f5d8655bad9a7f75f513a7945069127dda982130b4855f7a3b7367d92"
+    },
+    {
+      "path": "benchmarks/__init__.py",
+      "size_bytes": 27,
+      "sha256": "eafb42b4dcca52e74f775d89a43329d50479f817559d8eaf4fafdc3045fce296"
+    },
+    {
+      "path": "benchmarks/experimental/__init__.py",
+      "size_bytes": 56,
+      "sha256": "c8558cd551017d43d09b3e8c8ae915474ab5c807c1642b60ae2643f4d3e15201"
+    },
+    {
+      "path": "benchmarks/experimental/contextual_router_benchmark.py",
+      "size_bytes": 207,
+      "sha256": "8a55e6742699fe0b12766e56574a873009aaebac9d459014a2a4bc714b40fe77"
+    },
+    {
+      "path": "benchmarks/experimental/frontier_router_benchmark.py",
+      "size_bytes": 86,
+      "sha256": "a5e426582e6accd8d5faed74f454ce45034a58b0be8c37bd08c4b9531a8ee1d0"
+    },
+    {
+      "path": "benchmarks/goal_frontier_benchmark.py",
+      "size_bytes": 3216,
+      "sha256": "5142dad0b33acd6b904bf5d39dcaca30fc26cb4f13d6ed3c7aabe4a201fc652c"
+    },
+    {
+      "path": "benchmarks/minigrid_external_suite.py",
+      "size_bytes": 3982,
+      "sha256": "2a81b88533330055491cbf5a943b56234653f5aad7aaf8dde4ec6d527f233297"
+    },
+    {
+      "path": "build/lib/fgc/__init__.py",
+      "size_bytes": 330,
+      "sha256": "2f1a96ff4acd718608062832b3a88c6c3976f5e7b4dd765ff3ff63039d983d0c"
+    },
+    {
+      "path": "build/lib/fgc/adaptive_weights.py",
+      "size_bytes": 2871,
+      "sha256": "d6b6dd88ec812d2414c0d5971d6ada058e1de9b3c6f1e6ecd71a0f57b6675393"
+    },
+    {
+      "path": "build/lib/fgc/core.py",
+      "size_bytes": 4402,
+      "sha256": "2f4f9e3af8fd0d9e857e267338c373be21a389dc59d7634981826c7195ae81e2"
+    },
+    {
+      "path": "build/lib/fgc/exact_mdp.py",
+      "size_bytes": 5446,
+      "sha256": "ad3b087250fdf088b5ada4b5ab2aa2c656fc7ec38f48549e7d716540d4e00b64"
+    },
+    {
+      "path": "build/lib/fgc_growth/__init__.py",
+      "size_bytes": 443,
+      "sha256": "4935fd6eddf4de8c4856879f3b6dae9e76432d1e9d8f59933afeb49b60bc72cc"
+    },
+    {
+      "path": "build/lib/fgc_growth/advanced_cycle.py",
+      "size_bytes": 2053,
+      "sha256": "ad835abf72f1acbfe6bb842125e13fd5da232a1aa22068189df4308d30835aa7"
+    },
+    {
+      "path": "build/lib/fgc_growth/autocoder.py",
+      "size_bytes": 4051,
+      "sha256": "1a20b7d8b0771fd1b9592d140e57b3f7cde4da0e524f71fda868ac7dc76f82b3"
+    },
+    {
+      "path": "build/lib/fgc_growth/benchmark.py",
+      "size_bytes": 6730,
+      "sha256": "9f1abfe391b719f79daaa7bd5d126daa6ad8c70a7ae63c50f2144fd88db05e08"
+    },
+    {
+      "path": "build/lib/fgc_growth/canary.py",
+      "size_bytes": 1668,
+      "sha256": "091984370fe4ab0704ad4570bfc5847d085176724fe78a5c7890aa9982e80072"
+    },
+    {
+      "path": "build/lib/fgc_growth/cli.py",
+      "size_bytes": 16459,
+      "sha256": "3384e7542743ca10336babd79b96b9f2c9859b9587c45bda74921a7036d9c294"
+    },
+    {
+      "path": "build/lib/fgc_growth/code_lab.py",
+      "size_bytes": 14861,
+      "sha256": "875beb485e79116a7dc95b2fce5bafa5e066bd8771dba89d4c0d489daab5179f"
+    },
+    {
+      "path": "build/lib/fgc_growth/curriculum.py",
+      "size_bytes": 3810,
+      "sha256": "5fc619c4d3825a427e5bba748034e22a06bd2257591af09db109500942697db1"
+    },
+    {
+      "path": "build/lib/fgc_growth/evolution.py",
+      "size_bytes": 6635,
+      "sha256": "d859167d81def1bedafd21d53d2cb446260bc4ee507ec570088746b669190909"
+    },
+    {
+      "path": "build/lib/fgc_growth/experiment_scheduler.py",
+      "size_bytes": 6197,
+      "sha256": "14f0c6549fb3e138c22d8b9ab037f512148f86eb4044d192f0deccd3c91b6e7e"
+    },
+    {
+      "path": "build/lib/fgc_growth/experimental/__init__.py",
+      "size_bytes": 206,
+      "sha256": "378fa34ad1616eabf5a9977e7cb48276078215b5c08de16bf85c3afdc5869606"
+    },
+    {
+      "path": "build/lib/fgc_growth/external_scientist.py",
+      "size_bytes": 2364,
+      "sha256": "f45ab0b0d4e1ae588c89260cef9b33977957627570bd115a3e92ee6b2b0e2134"
+    },
+    {
+      "path": "build/lib/fgc_growth/feature_dsl.py",
+      "size_bytes": 5585,
+      "sha256": "9cb4a54eed823a7137b677d361db44535ad384c35a43aa5d49d09ce553f3deed"
+    },
+    {
+      "path": "build/lib/fgc_growth/feature_evolution.py",
+      "size_bytes": 9480,
+      "sha256": "89e5a261e5f1fbe456c48f9ebb9de127c1c092e1b6ba8719b502006fc5234773"
+    },
+    {
+      "path": "build/lib/fgc_growth/frontier_autocoder.py",
+      "size_bytes": 6124,
+      "sha256": "33d05ddda387e0f9b5a313d2e1a509ca9fc7b65c645769e83f0569536e69a63c"
+    },
+    {
+      "path": "build/lib/fgc_growth/frontier_benchmark.py",
+      "size_bytes": 12471,
+      "sha256": "ac0da0259c044e8b121bb3ea37ab46ef07d82ed0820fe5293929bb2e9e4536b4"
+    },
+    {
+      "path": "build/lib/fgc_growth/goal_frontier.py",
+      "size_bytes": 21945,
+      "sha256": "470bc74f4eb8dd09d35acddec0f55f3bc4b13cb4826f33656ef70a78aa9b6808"
+    },
+    {
+      "path": "build/lib/fgc_growth/growth_cycle.py",
+      "size_bytes": 4187,
+      "sha256": "9f31dd3ce3d8bc36b4feea63950cc18a362be0e91f3cf5e44f3362fd9d806682"
+    },
+    {
+      "path": "build/lib/fgc_growth/hypothesis.py",
+      "size_bytes": 2123,
+      "sha256": "543ed9b234531987e771bfd3a9da48f94d3e373fb109e8f54987df76166cceee"
+    },
+    {
+      "path": "build/lib/fgc_growth/memory.py",
+      "size_bytes": 7008,
+      "sha256": "5f129d5412861055552119bd6a4af4da516ea61ba8dffc8b78a9206a224fadcf"
+    },
+    {
+      "path": "build/lib/fgc_growth/memory_sentry.py",
+      "size_bytes": 4262,
+      "sha256": "3b74b81b4f3156840aacc8379639149c11da69619664e0e9f862a2fd4f9b6b41"
+    },
+    {
+      "path": "build/lib/fgc_growth/minigrid_agents.py",
+      "size_bytes": 11009,
+      "sha256": "958cb407d8f7f605780621a2e25f9a5b8c734cf2e237252bdef8719ec4b873da"
+    },
+    {
+      "path": "build/lib/fgc_growth/minigrid_semantics.py",
+      "size_bytes": 7990,
+      "sha256": "6499737147deacedc76aa8c6bcf3a8fcced0f14f13552e7c4061f57f5e124b4a"
+    },
+    {
+      "path": "build/lib/fgc_growth/patch_guard.py",
+      "size_bytes": 2377,
+      "sha256": "32aeeadedeb9738f56b9ee597ac4001b73de9f3714a4e4a691581af9197df5db"
+    },
+    {
+      "path": "build/lib/fgc_growth/policy.py",
+      "size_bytes": 7121,
+      "sha256": "72e8f81c9a509f8e35c7a152aae80b159030e5c68637bac39407b12a091f683b"
+    },
+    {
+      "path": "build/lib/fgc_growth/promotion.py",
+      "size_bytes": 3015,
+      "sha256": "fd8c55b9e7488ba4bb60ed73a24678186c012412cbd035436d6d7c660e6bb7d4"
+    },
+    {
+      "path": "build/lib/fgc_growth/provenance.py",
+      "size_bytes": 2552,
+      "sha256": "89f1ffbb7cc2f20f34c6bc2f1b65717043dd2f7776d4c6876b400263db7d18f6"
+    },
+    {
+      "path": "build/lib/fgc_growth/researcher.py",
+      "size_bytes": 7909,
+      "sha256": "846968bf9d5b1abb7d4e2db50ecbf9fd201ae968672399a5517feac050430fbc"
+    },
+    {
+      "path": "build/lib/fgc_growth/router_benchmark.py",
+      "size_bytes": 6827,
+      "sha256": "291f11c68bac058bb5fdb9eb8b1746edfe91bb45d76a9a5a8c5f1bff0a5c2673"
+    },
+    {
+      "path": "build/lib/fgc_growth/safe_web.py",
+      "size_bytes": 6659,
+      "sha256": "9da61d931cf1f98d3fc776ad76fa858ad90dde92a569aa45bbada9191c2ed67b"
+    },
+    {
+      "path": "build/lib/fgc_growth/sandbox.py",
+      "size_bytes": 7778,
+      "sha256": "16c19b32b04c5b59c5116803813a3b102fd291e13a5a0ebb2f70001042149ceb"
+    },
+    {
+      "path": "build/lib/fgc_growth/scientist_cycle.py",
+      "size_bytes": 4401,
+      "sha256": "775c99d80d2d6dd6f9bceaa742c8439cf15f07e7beb2dfd1612a0754af606741"
+    },
+    {
+      "path": "build/lib/fgc_growth/world_model.py",
+      "size_bytes": 8372,
+      "sha256": "dc58cee2b16ebfe8cd8aa27192496ac0ea956303e5426d100e012148127d7b10"
+    },
+    {
+      "path": "config/capabilities.json",
+      "size_bytes": 1862,
+      "sha256": "c7067b1cf63645913e322a723f36de9ae4d2d6a2b2faa212564092f42e4750f2"
+    },
+    {
+      "path": "config/code_lab_profiles.json",
+      "size_bytes": 614,
+      "sha256": "bff48dbef16ad28d5330b30d7c27a98afb0b97cefffff005640a5a66e5292608"
+    },
+    {
+      "path": "config/current_research_seed_2026-07-11.json",
+      "size_bytes": 2712,
+      "sha256": "7f9a0bf7ba76fca48348394a2a2255aa5eda4854b797e959f5cf2834bcdb0c3c"
+    },
+    {
+      "path": "config/research_queries.json",
+      "size_bytes": 687,
+      "sha256": "1a846a846d8dcd33b8ac009d5ef9db20c64d2913771cfcbd263267b7093e8a3d"
+    },
+    {
+      "path": "config/seed_sources.json",
+      "size_bytes": 1186,
+      "sha256": "b8d7b460011b011f37ebe59d96ad6139e41625b60cd4f32377438b6a056a2f61"
+    },
+    {
+      "path": "deploy/fgc-growth.service",
+      "size_bytes": 640,
+      "sha256": "06a59e6753aa39e8e4d2ff632c5e81d268b2fd244a46f1d1bb75545349dcbd12"
+    },
+    {
+      "path": "deploy/fgc-growth.timer",
+      "size_bytes": 177,
+      "sha256": "5c4d146646756d7157441c7075f57ab7fe5619b087f790ed30dd8596b6ae2526"
+    },
+    {
+      "path": "dist/fgc_growth_agent-0.5.0-py3-none-any.whl",
+      "size_bytes": 80001,
+      "sha256": "a51070303d70ea79424ac8069177abfed4e479e04b169f94d3255245ffaecff4"
+    },
+    {
+      "path": "docker/Dockerfile.code-lab",
+      "size_bytes": 488,
+      "sha256": "1eada700315338aebcd1c46437a25b0187d95566001990afe285cc48b84474b0"
+    },
+    {
+      "path": "docs/ADVANCED_ARCHITECTURE_V0.4.md",
+      "size_bytes": 3993,
+      "sha256": "038a913a37007936b2caa2f0716c460c9c8c352a649b84fd136af23f01acd942"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "size_bytes": 1498,
+      "sha256": "222f869bab6117e30c55fe66ac3c3b1eaf9f9b6b3e93be8ca63ea9cb4f444c33"
+    },
+    {
+      "path": "docs/AUTOMATION.md",
+      "size_bytes": 863,
+      "sha256": "a5238a8f95370f9ecf0fb1c9fd006ed178703094612f067ec340f2b9cf584289"
+    },
+    {
+      "path": "docs/CODE_LAB_ARCHITECTURE.md",
+      "size_bytes": 2678,
+      "sha256": "25ed066c47d47c5118465a2337d6b4e44e9d3ceee41ae4191381d055189cfaf6"
+    },
+    {
+      "path": "docs/DEPLOYMENT_V0.3.md",
+      "size_bytes": 1675,
+      "sha256": "5528afa2c99f71224311f9fb2bfbc96f2651dd67b6b75206e12852d5757b77ad"
+    },
+    {
+      "path": "docs/NETWORKED_GROWTH_REPORT.md",
+      "size_bytes": 6373,
+      "sha256": "06200ba68a3b0761de53c8c2a1df4068c796bb4ab18b14919cc20fdfeb32d410"
+    },
+    {
+      "path": "docs/NOVELTY_AND_RESEARCH_PLAN.md",
+      "size_bytes": 1477,
+      "sha256": "2d1493dfe5b1cbe562832f3c52ae6e04baf86330ccaa2acf670c00f20f212db8"
+    },
+    {
+      "path": "docs/PERMISSION_EXPANSION_V0.2.md",
+      "size_bytes": 1900,
+      "sha256": "d013e8e3cbc1d2a0735212389184304b2b90b95ee05e6261618751708791c000"
+    },
+    {
+      "path": "docs/RESEARCH_FRONTIER_2026.md",
+      "size_bytes": 3010,
+      "sha256": "531d738ecaeb869f6fc6929d7b0c3fe18d59b516df076ce3c9fb53052f208a0f"
+    },
+    {
+      "path": "docs/SECURITY_BOUNDARY.md",
+      "size_bytes": 1945,
+      "sha256": "9b657872bc0791596e6da0d3d119a583c1637145c24408a9fda6550a0d4cefdd"
+    },
+    {
+      "path": "docs/VALIDATION_V0.5.md",
+      "size_bytes": 4783,
+      "sha256": "7f560425022f9cd178f2d2826de39850312495397d7b2a2a7b0172df02a2418c"
+    },
+    {
+      "path": "pyproject.toml",
+      "size_bytes": 585,
+      "sha256": "f8ebfe1c415e1f75ca3d91b680da0c0ca9c233314ae9d7dda84db6c438ffc37d"
+    },
+    {
+      "path": "results/CLEAN_RELEASE_VALIDATION.json",
+      "size_bytes": 425,
+      "sha256": "192e2f65e6e4dbc30b618df495b3a92c5798708be7ecaa7ccf42853a8fb4023c"
+    },
+    {
+      "path": "results/GOAL_FRONTIER_VALIDATION_V0.5.json",
+      "size_bytes": 2829,
+      "sha256": "716a87583555e7ab40ec5579fb93aab269ca9bbc09d8177359cee4bbb76a3b6f"
+    },
+    {
+      "path": "results/VALIDATION_V0.5.json",
+      "size_bytes": 6492,
+      "sha256": "64e71f6ff8aeffd2350a0d687748d59b42ae96f293d6bf1ec2686af2fa80dd1a"
+    },
+    {
+      "path": "results/candidate_branch_v0.5.patch",
+      "size_bytes": 6850,
+      "sha256": "c210ec2c118eddee2bf2f7001a614d7f0371bc33b2537080d9612c0421dd7e78"
+    },
+    {
+      "path": "results/clean_release_pytest.txt",
+      "size_bytes": 100,
+      "sha256": "d3d79ee65adc32f4091baac76ad77c916d5136cd40d49e430438252dffa1c1b4"
+    },
+    {
+      "path": "results/clean_release_status.json",
+      "size_bytes": 1888,
+      "sha256": "4e89e6c952c8456ccf0a537d4e2fcda0a8acdb950492c418bda07dcb9bd116c7"
+    },
+    {
+      "path": "results/code_lab_candidate_v0.5.bundle",
+      "size_bytes": 93695,
+      "sha256": "c7066cd07d317a491bccd7e70295b0f3fc82668be619b546b9296017ed62cbbb"
+    },
+    {
+      "path": "results/code_lab_history_v0.5.txt",
+      "size_bytes": 327,
+      "sha256": "2b3540cc83f72178d0c8cfadc8678753c3740698a8e340060162303aa40c7a83"
+    },
+    {
+      "path": "results/frontier_autocode_v0.5.json",
+      "size_bytes": 17760,
+      "sha256": "97b33b12e8ea37a1a22b6ff5ec0cb446f4913fc55e9a757c4441471b37b90ada"
+    },
+    {
+      "path": "results/goal_frontier_12seed_paired_gains.csv",
+      "size_bytes": 316,
+      "sha256": "395827eca002dce5e62f4657de11b3f2b8413c5e2e11f1a3731eebea7b05c0fc"
+    },
+    {
+      "path": "results/goal_frontier_12seed_per_seed.csv",
+      "size_bytes": 7685,
+      "sha256": "0c796172405c5084aaf7827d6213e0bf045467672bb5f38e88d8c7d791163dc7"
+    },
+    {
+      "path": "results/lab_full_test_v0.5.json",
+      "size_bytes": 283,
+      "sha256": "a8c4a5fa262f4feef56052debeab8af1243de0128a40fd35400bf0cee0e8c8c3"
+    },
+    {
+      "path": "results/minigrid_external_v0.5/VALIDATION.json",
+      "size_bytes": 1705,
+      "sha256": "ee955c48e391827f11f14056300ef51c02d0c0d75277699752eccff136a77e51"
+    },
+    {
+      "path": "results/minigrid_external_v0.5/chunk_1000_1003/episodes.csv",
+      "size_bytes": 10187,
+      "sha256": "ce149592d009912f7c8f7044081435fc3b0482c51141d802a7752d6a669519e2"
+    },
+    {
+      "path": "results/minigrid_external_v0.5/chunk_1004_1007/episodes.csv",
+      "size_bytes": 10370,
+      "sha256": "2113afaa973ef10f10a762818c78fafda4fb48d416bd2e57bf4ed651759feeb8"
+    },
+    {
+      "path": "results/minigrid_external_v0.5/chunk_1008_1011/episodes.csv",
+      "size_bytes": 10060,
+      "sha256": "0937ab940d248d5e63db301933e1362aa1259ebe0a2697ae0533fb71e430b479"
+    },
+    {
+      "path": "results/minigrid_external_v0.5/episodes.csv",
+      "size_bytes": 29959,
+      "sha256": "7b17be2b4169f1744284276d4cb5596e75d3ca4c8e0829291bd3a2ebfe410288"
+    },
+    {
+      "path": "results/minigrid_external_v0.5/per_environment.csv",
+      "size_bytes": 1616,
+      "sha256": "4a233c4bcadff0ba4d5ee6a5e79eed98d71666458422ff13736aa8463497ad92"
+    },
+    {
+      "path": "results/minigrid_external_v0.5/summary.csv",
+      "size_bytes": 579,
+      "sha256": "2a45b94a68f26d6256a14a2e8926ddbc0176190422f1edaa2473d415cb14fd93"
+    },
+    {
+      "path": "results/provenance_verify_v0.5.json",
+      "size_bytes": 55,
+      "sha256": "274998ef44652168acff9051cf27a0d9bdd20cc6c2ecc519a145b70406ff1ee6"
+    },
+    {
+      "path": "results/status_v0.5.json",
+      "size_bytes": 1888,
+      "sha256": "4e89e6c952c8456ccf0a537d4e2fcda0a8acdb950492c418bda07dcb9bd116c7"
+    },
+    {
+      "path": "results/unsafe_candidate_result_v0.5.json",
+      "size_bytes": 851,
+      "sha256": "b387ac5dda08690ec8e7c883f72d3016b8350b8985caca0197c1403cd5b623c9"
+    },
+    {
+      "path": "scripts/build_code_lab_image.sh",
+      "size_bytes": 127,
+      "sha256": "5782ef3f478fb817e466d38ae42ae2cfb72d8c638b1fc632a2298fd18b86c5a3"
+    },
+    {
+      "path": "scripts/run_advanced_cycle.sh",
+      "size_bytes": 174,
+      "sha256": "5d96680bc6a8411dd82d40aa54f970cba24b0260352abf3987445bb952e5cfb9"
+    },
+    {
+      "path": "scripts/run_growth_cycle.sh",
+      "size_bytes": 299,
+      "sha256": "1788982cc6e5518ae53180aea8a38d9ad7ee9923a38b587ffd737d6d659e25e0"
+    },
+    {
+      "path": "scripts_benchmark.py",
+      "size_bytes": 3643,
+      "sha256": "854fce96487fb50a1610d2c6a47d92a85a7d971e51d8638f9dbc74eadbd0d009"
+    },
+    {
+      "path": "src/fgc/__init__.py",
+      "size_bytes": 330,
+      "sha256": "2f1a96ff4acd718608062832b3a88c6c3976f5e7b4dd765ff3ff63039d983d0c"
+    },
+    {
+      "path": "src/fgc/adaptive_weights.py",
+      "size_bytes": 2871,
+      "sha256": "d6b6dd88ec812d2414c0d5971d6ada058e1de9b3c6f1e6ecd71a0f57b6675393"
+    },
+    {
+      "path": "src/fgc/core.py",
+      "size_bytes": 4402,
+      "sha256": "2f4f9e3af8fd0d9e857e267338c373be21a389dc59d7634981826c7195ae81e2"
+    },
+    {
+      "path": "src/fgc/exact_mdp.py",
+      "size_bytes": 5446,
+      "sha256": "ad3b087250fdf088b5ada4b5ab2aa2c656fc7ec38f48549e7d716540d4e00b64"
+    },
+    {
+      "path": "src/fgc_growth/__init__.py",
+      "size_bytes": 443,
+      "sha256": "4935fd6eddf4de8c4856879f3b6dae9e76432d1e9d8f59933afeb49b60bc72cc"
+    },
+    {
+      "path": "src/fgc_growth/advanced_cycle.py",
+      "size_bytes": 2053,
+      "sha256": "ad835abf72f1acbfe6bb842125e13fd5da232a1aa22068189df4308d30835aa7"
+    },
+    {
+      "path": "src/fgc_growth/autocoder.py",
+      "size_bytes": 4051,
+      "sha256": "1a20b7d8b0771fd1b9592d140e57b3f7cde4da0e524f71fda868ac7dc76f82b3"
+    },
+    {
+      "path": "src/fgc_growth/benchmark.py",
+      "size_bytes": 6730,
+      "sha256": "9f1abfe391b719f79daaa7bd5d126daa6ad8c70a7ae63c50f2144fd88db05e08"
+    },
+    {
+      "path": "src/fgc_growth/canary.py",
+      "size_bytes": 1668,
+      "sha256": "091984370fe4ab0704ad4570bfc5847d085176724fe78a5c7890aa9982e80072"
+    },
+    {
+      "path": "src/fgc_growth/cli.py",
+      "size_bytes": 16459,
+      "sha256": "3384e7542743ca10336babd79b96b9f2c9859b9587c45bda74921a7036d9c294"
+    },
+    {
+      "path": "src/fgc_growth/code_lab.py",
+      "size_bytes": 14861,
+      "sha256": "875beb485e79116a7dc95b2fce5bafa5e066bd8771dba89d4c0d489daab5179f"
+    },
+    {
+      "path": "src/fgc_growth/curriculum.py",
+      "size_bytes": 3810,
+      "sha256": "5fc619c4d3825a427e5bba748034e22a06bd2257591af09db109500942697db1"
+    },
+    {
+      "path": "src/fgc_growth/evolution.py",
+      "size_bytes": 6635,
+      "sha256": "d859167d81def1bedafd21d53d2cb446260bc4ee507ec570088746b669190909"
+    },
+    {
+      "path": "src/fgc_growth/experiment_scheduler.py",
+      "size_bytes": 6197,
+      "sha256": "14f0c6549fb3e138c22d8b9ab037f512148f86eb4044d192f0deccd3c91b6e7e"
+    },
+    {
+      "path": "src/fgc_growth/experimental/__init__.py",
+      "size_bytes": 206,
+      "sha256": "378fa34ad1616eabf5a9977e7cb48276078215b5c08de16bf85c3afdc5869606"
+    },
+    {
+      "path": "src/fgc_growth/external_scientist.py",
+      "size_bytes": 2364,
+      "sha256": "f45ab0b0d4e1ae588c89260cef9b33977957627570bd115a3e92ee6b2b0e2134"
+    },
+    {
+      "path": "src/fgc_growth/feature_dsl.py",
+      "size_bytes": 5585,
+      "sha256": "9cb4a54eed823a7137b677d361db44535ad384c35a43aa5d49d09ce553f3deed"
+    },
+    {
+      "path": "src/fgc_growth/feature_evolution.py",
+      "size_bytes": 9480,
+      "sha256": "89e5a261e5f1fbe456c48f9ebb9de127c1c092e1b6ba8719b502006fc5234773"
+    },
+    {
+      "path": "src/fgc_growth/frontier_autocoder.py",
+      "size_bytes": 6124,
+      "sha256": "33d05ddda387e0f9b5a313d2e1a509ca9fc7b65c645769e83f0569536e69a63c"
+    },
+    {
+      "path": "src/fgc_growth/frontier_benchmark.py",
+      "size_bytes": 12471,
+      "sha256": "ac0da0259c044e8b121bb3ea37ab46ef07d82ed0820fe5293929bb2e9e4536b4"
+    },
+    {
+      "path": "src/fgc_growth/goal_frontier.py",
+      "size_bytes": 21945,
+      "sha256": "470bc74f4eb8dd09d35acddec0f55f3bc4b13cb4826f33656ef70a78aa9b6808"
+    },
+    {
+      "path": "src/fgc_growth/growth_cycle.py",
+      "size_bytes": 4187,
+      "sha256": "9f31dd3ce3d8bc36b4feea63950cc18a362be0e91f3cf5e44f3362fd9d806682"
+    },
+    {
+      "path": "src/fgc_growth/hypothesis.py",
+      "size_bytes": 2123,
+      "sha256": "543ed9b234531987e771bfd3a9da48f94d3e373fb109e8f54987df76166cceee"
+    },
+    {
+      "path": "src/fgc_growth/memory.py",
+      "size_bytes": 7008,
+      "sha256": "5f129d5412861055552119bd6a4af4da516ea61ba8dffc8b78a9206a224fadcf"
+    },
+    {
+      "path": "src/fgc_growth/memory_sentry.py",
+      "size_bytes": 4262,
+      "sha256": "3b74b81b4f3156840aacc8379639149c11da69619664e0e9f862a2fd4f9b6b41"
+    },
+    {
+      "path": "src/fgc_growth/minigrid_agents.py",
+      "size_bytes": 11009,
+      "sha256": "958cb407d8f7f605780621a2e25f9a5b8c734cf2e237252bdef8719ec4b873da"
+    },
+    {
+      "path": "src/fgc_growth/minigrid_semantics.py",
+      "size_bytes": 7990,
+      "sha256": "6499737147deacedc76aa8c6bcf3a8fcced0f14f13552e7c4061f57f5e124b4a"
+    },
+    {
+      "path": "src/fgc_growth/patch_guard.py",
+      "size_bytes": 2377,
+      "sha256": "32aeeadedeb9738f56b9ee597ac4001b73de9f3714a4e4a691581af9197df5db"
+    },
+    {
+      "path": "src/fgc_growth/policy.py",
+      "size_bytes": 7121,
+      "sha256": "72e8f81c9a509f8e35c7a152aae80b159030e5c68637bac39407b12a091f683b"
+    },
+    {
+      "path": "src/fgc_growth/promotion.py",
+      "size_bytes": 3015,
+      "sha256": "fd8c55b9e7488ba4bb60ed73a24678186c012412cbd035436d6d7c660e6bb7d4"
+    },
+    {
+      "path": "src/fgc_growth/provenance.py",
+      "size_bytes": 2552,
+      "sha256": "89f1ffbb7cc2f20f34c6bc2f1b65717043dd2f7776d4c6876b400263db7d18f6"
+    },
+    {
+      "path": "src/fgc_growth/researcher.py",
+      "size_bytes": 7909,
+      "sha256": "846968bf9d5b1abb7d4e2db50ecbf9fd201ae968672399a5517feac050430fbc"
+    },
+    {
+      "path": "src/fgc_growth/router_benchmark.py",
+      "size_bytes": 6827,
+      "sha256": "291f11c68bac058bb5fdb9eb8b1746edfe91bb45d76a9a5a8c5f1bff0a5c2673"
+    },
+    {
+      "path": "src/fgc_growth/safe_web.py",
+      "size_bytes": 6659,
+      "sha256": "9da61d931cf1f98d3fc776ad76fa858ad90dde92a569aa45bbada9191c2ed67b"
+    },
+    {
+      "path": "src/fgc_growth/sandbox.py",
+      "size_bytes": 7778,
+      "sha256": "16c19b32b04c5b59c5116803813a3b102fd291e13a5a0ebb2f70001042149ceb"
+    },
+    {
+      "path": "src/fgc_growth/scientist_cycle.py",
+      "size_bytes": 4401,
+      "sha256": "775c99d80d2d6dd6f9bceaa742c8439cf15f07e7beb2dfd1612a0754af606741"
+    },
+    {
+      "path": "src/fgc_growth/world_model.py",
+      "size_bytes": 8372,
+      "sha256": "dc58cee2b16ebfe8cd8aa27192496ac0ea956303e5426d100e012148127d7b10"
+    },
+    {
+      "path": "src/fgc_growth_agent.egg-info/PKG-INFO",
+      "size_bytes": 343,
+      "sha256": "42a19d0df58d88855fabb2fa601cc63d03e7f52caeceba8eb80abbb0b0286993"
+    },
+    {
+      "path": "src/fgc_growth_agent.egg-info/SOURCES.txt",
+      "size_bytes": 1946,
+      "sha256": "be6965d913d2a554d6c6df0356efab966724573039612bee317734478384087e"
+    },
+    {
+      "path": "src/fgc_growth_agent.egg-info/dependency_links.txt",
+      "size_bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "src/fgc_growth_agent.egg-info/entry_points.txt",
+      "size_bytes": 51,
+      "sha256": "836a6626ba6162980cfe11438a1428f1fee2e76cd0771b33b46cdbeb6ca818b2"
+    },
+    {
+      "path": "src/fgc_growth_agent.egg-info/requires.txt",
+      "size_bytes": 53,
+      "sha256": "da97f9d421ff5c4831e22865c1f4f172a8b2d2bdd2aea918d4e7b30b788a09b7"
+    },
+    {
+      "path": "src/fgc_growth_agent.egg-info/top_level.txt",
+      "size_bytes": 15,
+      "sha256": "49cdec15e8510ea43f33fb503fc3e459a93944f4d15c91b743c534844f7c71f2"
+    },
+    {
+      "path": "tests/test_canary.py",
+      "size_bytes": 428,
+      "sha256": "48ee0b58f14ca535a18f28653587fd043c8030738449fb59e500a9af9207280d"
+    },
+    {
+      "path": "tests/test_code_lab.py",
+      "size_bytes": 2413,
+      "sha256": "7468c669e82abf9e766f4f2e1036c320bd7c92dee666ee526635fdac4f28d0d0"
+    },
+    {
+      "path": "tests/test_evolution.py",
+      "size_bytes": 1110,
+      "sha256": "08bbd4ed9c162dae4035950b40b1d7ba7ff647aa3e9f55e490511d325f53bb3f"
+    },
+    {
+      "path": "tests/test_experiment_scheduler.py",
+      "size_bytes": 898,
+      "sha256": "9c4cb7e88e9d5965c554a062cc8a01ab4bbd432c0ed4752eb962e250c141c10b"
+    },
+    {
+      "path": "tests/test_feature_dsl.py",
+      "size_bytes": 937,
+      "sha256": "9d28363fbebd1f0b9b8635780ff2be25d04fe9208f1baec5d47c4ab8112e13f7"
+    },
+    {
+      "path": "tests/test_feature_evolution.py",
+      "size_bytes": 833,
+      "sha256": "09708ad89a4243f7681ce36214560578376682e6ca2b6307a0f6f6c9264308e6"
+    },
+    {
+      "path": "tests/test_frontier_benchmark.py",
+      "size_bytes": 312,
+      "sha256": "5a1648d84848f8dbd04fb9267ccc201367f60c3a9680b8a63c625152205ccae9"
+    },
+    {
+      "path": "tests/test_goal_frontier.py",
+      "size_bytes": 1230,
+      "sha256": "549186f9e305a020658780a748dbc94070a261e883b47c24764bac1622dfd34a"
+    },
+    {
+      "path": "tests/test_growth_cycle.py",
+      "size_bytes": 1252,
+      "sha256": "154c7319f4b6ed81704e8946a8de491f85ef6ad407122344ac835bbdc84d68b3"
+    },
+    {
+      "path": "tests/test_hypothesis.py",
+      "size_bytes": 712,
+      "sha256": "c28db738841535506d1ef286690904da1340b989219b4b237aa9921e97acbc47"
+    },
+    {
+      "path": "tests/test_memory_quarantine.py",
+      "size_bytes": 744,
+      "sha256": "f73b093b86d5b592b8d5cdb37e2fbfc8b5d4466fa291f7f06b5fec261d056b89"
+    },
+    {
+      "path": "tests/test_memory_sentry.py",
+      "size_bytes": 928,
+      "sha256": "4427116b303347ae361e3202b09a02eaaeda9b1d3a4e36676d7160a28591ba48"
+    },
+    {
+      "path": "tests/test_minigrid_external.py",
+      "size_bytes": 1094,
+      "sha256": "a0d32c00900f32922829e8fca3de515c83a9ecdc02761db71c3a77cdbdaca2ba"
+    },
+    {
+      "path": "tests/test_patch_guard.py",
+      "size_bytes": 452,
+      "sha256": "97f3957ced95bde34f74521b657d83ae00233382fda7c61f3edd3f218311f751"
+    },
+    {
+      "path": "tests/test_policy.py",
+      "size_bytes": 380,
+      "sha256": "bc7bf138af27cad3687e42681731e66779c7e227d6a77cb90c49669736090dbf"
+    },
+    {
+      "path": "tests/test_provenance.py",
+      "size_bytes": 521,
+      "sha256": "eb0e8298ea29153705d0a19996855e1c050029e5033ee52761f51ddc0a5056e3"
+    },
+    {
+      "path": "tests/test_router_benchmark.py",
+      "size_bytes": 514,
+      "sha256": "8b977bcc478d2db69f00a081bfe778a3cf7710b595bf1b637ba0b4aae1fef16e"
+    },
+    {
+      "path": "tests/test_sandbox.py",
+      "size_bytes": 616,
+      "sha256": "0a5f0d774a589c8fd2a12677927566eaac2c3aa4d28941b9f39393a4e1047a44"
+    },
+    {
+      "path": "tests/test_scientist_cycle.py",
+      "size_bytes": 889,
+      "sha256": "76d52851d72cb89e99f965b23ce284e4cd71359e7d53ba81132b45171ab101c3"
+    },
+    {
+      "path": "tests/test_world_model.py",
+      "size_bytes": 1270,
+      "sha256": "4c1bd415acb894b66b3b7e3431b01e6a28229b975f2128c9b9bc42f1c238c0c4"
+    },
+    {
+      "path": "workspace/candidate_genome.json",
+      "size_bytes": 210,
+      "sha256": "75311ea3607a37771e43d0e7ea0d4b8737e6ca6f454ea4fe48f7dcb2da38dbaf"
+    },
+    {
+      "path": "workspace/feature_program.json",
+      "size_bytes": 417,
+      "sha256": "989316fb2102b3e9ed28106639e9b527e134a4fe94780559135d3e16923670a3"
+    },
+    {
+      "path": "workspace/provenance/growth_ledger.jsonl",
+      "size_bytes": 1635,
+      "sha256": "de65f6bdbd93a3deb14bb524b00121e4b95b010cc9f427f5634a1c205db40ef4"
+    }
+  ]
+}

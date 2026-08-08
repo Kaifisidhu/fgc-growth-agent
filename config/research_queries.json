@@ -1,0 +1,26 @@
+[
+  {
+    "query": "self-improving agents safe self-evolution automatic evaluator",
+    "priority": 1.0
+  },
+  {
+    "query": "empowerment attainable utility preservation goal-conditioned controllability",
+    "priority": 1.0
+  },
+  {
+    "query": "active inference agency world models counterfactual planning",
+    "priority": 0.9
+  },
+  {
+    "query": "agent memory poisoning indirect prompt injection system-level defenses",
+    "priority": 1.0
+  },
+  {
+    "query": "multi-objective reinforcement learning adaptive preference weights",
+    "priority": 0.8
+  },
+  {
+    "query": "open-ended learning curriculum generation distribution shift robust control",
+    "priority": 0.9
+  }
+]

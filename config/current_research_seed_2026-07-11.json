@@ -1,0 +1,54 @@
+[
+  {
+    "title": "Architecting Secure AI Agents: Perspectives on System-Level Defenses Against Indirect Prompt Injection Attacks",
+    "source": "arXiv",
+    "published": "2026-03-31",
+    "url": "https://arxiv.org/abs/2603.30016",
+    "use_for_fgc": "Treat system architecture and constrained observation/action surfaces as the primary defence, rather than relying only on text filtering."
+  },
+  {
+    "title": "Prompt Injection Attacks on Agentic Coding Assistants: A Systematic Analysis of Vulnerabilities in Skills, Tools, and Protocol Ecosystems",
+    "source": "arXiv",
+    "published": "2026-01-24",
+    "url": "https://arxiv.org/abs/2601.17548",
+    "use_for_fgc": "Use defence in depth, separate untrusted evidence from authority, and prevent tool or memory content from granting permissions."
+  },
+  {
+    "title": "AI Agent Security Cheat Sheet",
+    "source": "OWASP",
+    "published": "current guidance accessed 2026-07-11",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+    "use_for_fgc": "Apply least privilege, per-tool permission scopes, explicit authorization for sensitive actions, memory protection, and audit logging."
+  },
+  {
+    "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+    "source": "NIST",
+    "published": "2024-07-26",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "use_for_fgc": "Organize evaluation under govern, map, measure, and manage; record risk and performance trade-offs instead of claiming zero risk."
+  },
+  {
+    "title": "arXiv API User's Manual",
+    "source": "arXiv official documentation",
+    "url": "https://info.arxiv.org/help/api/user-manual.html",
+    "use_for_fgc": "Use the official Atom API, limit requests, and space automated calls."
+  },
+  {
+    "title": "Crossref REST API tips",
+    "source": "Crossref official documentation",
+    "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/tips-for-using-the-crossref-rest-api/",
+    "use_for_fgc": "Use responsible request rates and efficient metadata retrieval."
+  },
+  {
+    "title": "OpenAlex API",
+    "source": "OpenAlex official documentation",
+    "url": "https://developers.openalex.org/api-reference/introduction",
+    "use_for_fgc": "Add broad scholarly metadata and citation signals through a read-only API source."
+  },
+  {
+    "title": "Semantic Scholar Academic Graph API",
+    "source": "Semantic Scholar official documentation",
+    "url": "https://www.semanticscholar.org/product/api",
+    "use_for_fgc": "Use as an optional metadata source; respect endpoint rate limits and do not embed private API keys in the agent."
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "before": {
+    "weights": [
+      0.15,
+      0.1,
+      0.1,
+      0.05,
+      0.7,
+      -0.05
+    ],
+    "generation": 0,
+    "parent_id": "seed"
+  },
+  "after": {
+    "weights": [
+      1.1695570241875484,
+      1.1244127996365672,
+      -0.0724764991307094,
+      0.5491084363417825,
+      -0.7880537663356102,
+      -0.25489020102908105
+    ],
+    "generation": 5,
+    "parent_id": "g4"
+  },
+  "accepted_changes": 5,
+  "attempts": 114,
+  "history": "/mnt/data/FGC_Growth_Agent/results/evolution_history.json",
+  "memory": {
+    "sources": 0,
+    "observations": 0,
+    "experiments": 151
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": "0.1.0",
+  "policy_digest": "8b9a8b2c3ba68d99d337484bfd7d3b53d0f247f2f8df314cc2da458a9b9d48b6",
+  "network_enabled": true,
+  "allowed_domains": [
+    "api.crossref.org",
+    "arxiv.org",
+    "export.arxiv.org"
+  ],
+  "automatic_parameter_commit": true,
+  "automatic_code_commit": false,
+  "genome": {
+    "weights": [
+      1.1695570241875484,
+      1.1244127996365672,
+      -0.0724764991307094,
+      0.5491084363417825,
+      -0.7880537663356102,
+      -0.25489020102908105
+    ],
+    "generation": 5,
+    "parent_id": "g4"
+  },
+  "memory": {
+    "sources": 0,
+    "observations": 0,
+    "experiments": 151
+  }
+}

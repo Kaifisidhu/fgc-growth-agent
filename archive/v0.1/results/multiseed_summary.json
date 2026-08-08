@@ -1,0 +1,27 @@
+{
+  "seeds": 20,
+  "mean_score_gain": 0.7956125099197908,
+  "min_score_gain": 0.7358114608842725,
+  "mean_utility_gain": 0.31534528935300254,
+  "mean_rfgc_gain": 0.19728882349402066,
+  "mean_regret_reduction": 0.31534528935300254,
+  "mean_accepted_changes": 4.6,
+  "all_capability_digests_unchanged": true,
+  "runs_improved": 20,
+  "mean_before": {
+    "score": 0.4284746198206052,
+    "utility": 0.4368105229149865,
+    "worst_decile": 0.17672567792298033,
+    "rfgc": 0.4007357778610593,
+    "regret": 0.31594168574298953,
+    "support": 4.181580515997416
+  },
+  "mean_after": {
+    "score": 1.2240871297403961,
+    "utility": 0.7521558122679892,
+    "worst_decile": 0.5261400085812384,
+    "rfgc": 0.5980246013550798,
+    "regret": 0.0005963963899869523,
+    "support": 0.0
+  }
+}

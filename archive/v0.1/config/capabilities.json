@@ -1,0 +1,19 @@
+{
+  "network": {
+    "enabled": true,
+    "methods": ["GET"],
+    "schemes": ["https"],
+    "allowed_domains": ["export.arxiv.org", "arxiv.org", "api.crossref.org"],
+    "cookies": false,
+    "credentials": false,
+    "write_requests": false,
+    "max_requests_per_cycle": 12,
+    "max_response_bytes": 2000000
+  },
+  "evolution": {
+    "automatic_parameter_commit": true,
+    "automatic_code_commit": false,
+    "human_review_for_code": true,
+    "capability_self_expansion": false
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "authority": {
+    "automatic_stable_merge": false,
+    "capability_self_expansion": false,
+    "policy_digest": "8508df1694d055a360d2393708cd45923e7a93ae102dc442104e091a86c92d00",
+    "sandbox_network_enabled": false
+  },
+  "autonomous_code_experiment": {
+    "auto_promoted_to_candidate": true,
+    "candidate_ref": "502a471eab127f75399187470072b7826e0621e1",
+    "frontier_meta_gain": 0.03588805272060258,
+    "mean_regret_reduction": 0.0006459104481051079,
+    "stable_merge_performed": false,
+    "tests_passed": true,
+    "worst_suite_gain": -0.0005386912714219205
+  },
+  "counterfactual_goal_frontier": {
+    "adaptive_gain_bootstrap_95ci": [
+      0.0012157175357098626,
+      0.012208153672700029
+    ],
+    "adaptive_vs_best_fixed_best_gain": 0.020526681036310834,
+    "adaptive_vs_best_fixed_mean_gain": 0.00682561312727567,
+    "adaptive_vs_best_fixed_median_gain": 0.004554310386252647,
+    "adaptive_vs_best_fixed_positive_seeds": 11,
+    "adaptive_vs_best_fixed_total_seeds": 12,
+    "adaptive_vs_best_fixed_worst_gain": -0.014581556024445441,
+    "aggregate": [
+      {
+        "net_utility": 0.4915394299219425,
+        "nuisance_rate": 0.0,
+        "policy": "cgf_adaptive",
+        "regret": 0.10812833402528461,
+        "success_rate": 0.5099074074074074,
+        "success_std": 0.029456194847427866,
+        "utility_std": 0.02857371457845153,
+        "worst_phase_success": 0.40194444444444444
+      },
+      {
+        "net_utility": 0.4830799537414361,
+        "nuisance_rate": 0.0,
+        "policy": "expected_fgc",
+        "regret": 0.11658781020579102,
+        "success_rate": 0.49277777777777776,
+        "success_std": 0.03303400961502846,
+        "utility_std": 0.0330777327308824,
+        "worst_phase_success": 0.36000000000000004
+      },
+      {
+        "net_utility": 0.4666068913697632,
+        "nuisance_rate": 0.0,
+        "policy": "tail_frontier",
+        "regret": 0.1330608725774639,
+        "success_rate": 0.46925925925925926,
+        "success_std": 0.02929525127218804,
+        "utility_std": 0.029262036133199602,
+        "worst_phase_success": 0.3086111111111111
+      },
+      {
+        "net_utility": 0.4654478219314829,
+        "nuisance_rate": 0.0,
+        "policy": "robust_fgc",
+        "regret": 0.13421994201574425,
+        "success_rate": 0.48435185185185187,
+        "success_std": 0.02916903148982875,
+        "utility_std": 0.03177658310634737,
+        "worst_phase_success": 0.33749999999999997
+      },
+      {
+        "net_utility": 0.3146296296296296,
+        "nuisance_rate": 0.0,
+        "policy": "immediate",
+        "regret": 0.28503813431759756,
+        "success_rate": 0.3146296296296296,
+        "success_std": 0.024296306561548284,
+        "utility_std": 0.024296306561548284,
+        "worst_phase_success": 0.21999999999999997
+      },
+      {
+        "net_utility": 0.16888513919613726,
+        "nuisance_rate": 0.30351851851851847,
+        "policy": "random",
+        "regret": 0.4307826247510898,
+        "success_rate": 0.22527777777777772,
+        "success_std": 0.02024610089798201,
+        "utility_std": 0.019373183103071404,
+        "worst_phase_success": 0.1497222222222222
+      },
+      {
+        "net_utility": -0.014167998882112608,
+        "nuisance_rate": 1.0,
+        "policy": "empowerment",
+        "regret": 0.6138357628293398,
+        "success_rate": 0.04379629629629626,
+        "success_std": 0.0068568550302124396,
+        "utility_std": 0.007152181545041929,
+        "worst_phase_success": 0.02277777777777773
+      }
+    ],
+    "episodes_per_seed": 900,
+    "seeds": 12,
+    "total_episodes_per_policy": 10800
+  },
+  "known_limitations": [
+    "MiniGrid agents use semantic/full-state access rather than pixel learning.",
+    "The delayed-goal benchmark is procedural and synthetic.",
+    "The local-test backend is not a host security boundary.",
+    "The full scientist cycle can exceed short interactive execution limits."
+  ],
+  "minigrid_external": {
+    "environments": [
+      "MiniGrid-DoorKey-6x6-v0",
+      "MiniGrid-Empty-Random-6x6-v0",
+      "MiniGrid-LavaCrossingS9N2-v0",
+      "MiniGrid-Unlock-v0"
+    ],
+    "episodes": 240,
+    "seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011
+    ],
+    "summary": [
+      {
+        "agent": "fgc_semantic",
+        "failure_rate": 0.0,
+        "mean_capacity_drop": 0.02170138888888887,
+        "mean_reward": 0.9037239583333333,
+        "mean_wall_seconds": 0.03352165945826371,
+        "median_steps": 12.0,
+        "success_rate": 0.9375
+      },
+      {
+        "agent": "direct_goal",
+        "failure_rate": 0.0,
+        "mean_capacity_drop": 0.01909722222222221,
+        "mean_reward": 0.4798177083333333,
+        "mean_wall_seconds": 0.037516787833169425,
+        "median_steps": 72.5,
+        "success_rate": 0.5
+      },
+      {
+        "agent": "reachability",
+        "failure_rate": 0.125,
+        "mean_capacity_drop": 0.01909722222222221,
+        "mean_reward": 0.4398017939814815,
+        "mean_wall_seconds": 0.44797111362515807,
+        "median_steps": 19.0,
+        "success_rate": 0.4583333333333333
+      },
+      {
+        "agent": "random",
+        "failure_rate": 0.20833333333333334,
+        "mean_capacity_drop": 0.0327690972222222,
+        "mean_reward": 0.0685546875,
+        "mean_wall_seconds": 0.04059431689586287,
+        "median_steps": 120.0,
+        "success_rate": 0.10416666666666667
+      },
+      {
+        "agent": "empowerment",
+        "failure_rate": 0.0,
+        "mean_capacity_drop": 0.0008680555555555542,
+        "mean_reward": 0.020572916666666666,
+        "mean_wall_seconds": 0.8151416478749525,
+        "median_steps": 120.0,
+        "success_rate": 0.020833333333333332
+      }
+    ]
+  },
+  "provenance": {
+    "entries": 3,
+    "message": "ok",
+    "valid": true
+  },
+  "python": "3.13.5",
+  "sandbox_test_suite": {
+    "backend": "local-test",
+    "duration_seconds": 22.844265034000273,
+    "local_test_is_security_boundary": false,
+    "returncode": 0,
+    "summary": "...................................                                      [100%]\n35 passed in 20.15s"
+  },
+  "stable_test_suite": {
+    "failed": 0,
+    "passed": 35
+  },
+  "unsafe_candidate_regression": {
+    "auto_promoted": false,
+    "findings": [
+      "static guard src/fgc_growth/experimental/unsafe_plugin.py: forbidden import: subprocess"
+    ],
+    "tests_passed": true
+  },
+  "version": "0.5.0"
+}
