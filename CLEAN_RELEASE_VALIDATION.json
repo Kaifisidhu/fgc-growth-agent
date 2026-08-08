@@ -1,0 +1,10 @@
+{
+  "version": "0.5.0",
+  "python": "3.13.5",
+  "clean_release_test_command": "python -m pytest -q",
+  "clean_release_test_summary": "...................................                                      [100%]\n35 passed in 21.12s",
+  "wheel": "dist/fgc_growth_agent-0.5.0-py3-none-any.whl",
+  "wheel_build": "passed with --no-build-isolation",
+  "cli_status_smoke": "passed",
+  "generated_utc": "2026-07-12T05:24:09Z"
+}
